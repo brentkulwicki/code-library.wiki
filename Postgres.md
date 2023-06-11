@@ -18,3 +18,10 @@ Finally, you will need to run the backup command to seed the database.
 - For Docker, `docker exec <container-name> psql -U <postgres-username> -f /var/opt/backup/<filename>.sql`
 - For native, `psql -U <postgres-username> -f /path/to/file/<filename>.sql`
 
+## Postgres connection string makeup
+When connecting to a Postgres DB with a connection string, it will look like the following:
+`postgresql://USER:PASSWORD@HOST:PORT/DATABASE`
+- USER = username for the DB user
+- PASSWORD = user password for DB user
+- PORT = Port it is running on (Default is 5432 for Postgres)
+- DATABASE = Database name you are trying to connect to
