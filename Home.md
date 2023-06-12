@@ -1,1 +1,1 @@
-This is the wiki that is the personal library of things that I struggled through or didn't do enough to remember exactly how to do it, so I wrote it down somewhere (mostly Notion...) but have now put it onto GitHub so it'll last forever.
+This is my personal code library with example of patterns and things I use often and want to keep track of.
